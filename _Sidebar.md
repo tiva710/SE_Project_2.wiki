@@ -1,6 +1,6 @@
 * [Installation](Installation)
-* [Usage Guide](Usage_Guide)
-* [Use Cases](Use_Cases)
+* [Usage Guide](Usage Guide)
+* [Use Cases](Use Cases)
 * [API](API)
 * [Testing](Testing)
 * [Dependencies](Dependencies)
