@@ -1,5 +1,5 @@
 * [Installation](Installation)
-* [Usage](Usage)
+* [Usage Guide](Usage Guide)
 * [Use Cases](Use_Cases)
 * [API](API)
 * [Testing](Testing)
