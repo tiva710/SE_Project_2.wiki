@@ -5,7 +5,7 @@
 * [Testing](Testing)
 * [Dependencies](Dependencies)
 * [Support & Troubleshooting](Support-&-Troubleshooting)
-* [Contributing & Code of Conduct](Contributing)
+* [Contributing & Code of Conduct](Contributing-&-Code-of-Conduct)
 * [Changelog](Changelog)
 * [Citation](Citation)
 * [License](License)
