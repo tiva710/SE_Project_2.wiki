@@ -8,4 +8,4 @@
 * [Contributing & Code of Conduct](Contributing-&-Code-of-Conduct)
 * [Changelog](Changelog)
 * [Citation](Citation)
-* [License](License
+* [License](License)
