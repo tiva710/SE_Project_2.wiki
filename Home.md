@@ -1,1 +1,1 @@
-Welcome to the SE_Project_2 wiki!
+Welcome to the ReqTrace wiki!
