@@ -7,3 +7,4 @@
 * [Contributing & Code of Conduct](Contributing-&-Code-of-Conduct)
 * [Citation](Citation)
 * [License](License)
+* [Security](Security)
